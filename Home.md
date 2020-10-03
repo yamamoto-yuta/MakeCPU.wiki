@@ -8,7 +8,15 @@
 ---
 
 ## 1. Dockerイメージ（[yama07/docker-ubuntu-lxde](https://hub.docker.com/r/yama07/docker-ubuntu-lxde)）をpull
-- 18.04だとVivadoが対応してなかったので16.04にした
+- 18.04だと18.04.5だったためVivadoが対応してなかったので16.04にした
+> Warning: your are running on a Linux OS that is not officially supported. The supported operating systems are:
+>
+> Red Hat Enterprise Linux 7.4-7.7, and 8.1.  
+> CentOS Linux 7.4-7.7, and 8.1.  
+> Ubuntu Linux 16.04.5, 16.04.6, 18.04.1, 18.04.2, 18.04.3, and 18.04.4 LTS.  
+> Amazon Linux 2 AL2 LTS.  
+> SUSE Enterprise Linux 12.4.  
+
 ```
 $ docker pull yama07/docker-ubuntu-lxde:ubuntu16.04_ja
 ```
